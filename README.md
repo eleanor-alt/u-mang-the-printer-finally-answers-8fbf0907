@@ -6,11 +6,20 @@
 
 One line from the office printer itself: its weary, literal, faintly passive-aggressive comeback to every paper jam, cryptic error code and thump — after eleven years and 41,209 sheets fed without a single complaint. The program writes that single line to `/output/entry.txt`.
 
+## The line
+
+> In eleven years I have fed 41,209 sheets without a single complaint. The one you folded in half and rammed in sideways was not a jam — it was a decision.
+
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+The program writes the printer's single line (153 characters, UTF-8) to
+`/output/entry.txt`, creating the directory if needed. It validates the
+line length (1–240 characters) before writing and exits with an error if
+the line is ever out of range.
 
 ---
 
